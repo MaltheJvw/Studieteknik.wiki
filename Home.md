@@ -1,5 +1,5 @@
 * Øvelse 
   * vandfal
-  * vandfal
-  * vandfal
+  * agile
+  * agile
 

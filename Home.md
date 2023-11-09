@@ -4,5 +4,6 @@
   * agile
 
 
-![image](https://github.com/MaltheJvw/Studieteknik/assets/132903532/aaa522a8-2386-4c4f-aebe-3fcb6be0473d)
+![image](https://github.com/MaltheJvw/Studieteknik/assets/132903532/1a6fc296-4bc1-4991-b8d9-1069c8612882)
+
 

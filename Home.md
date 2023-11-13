@@ -10,7 +10,7 @@
 * [Images](https://github.com/MaltheJvw/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/MaltheJvw/Studieteknik/wiki/Blockquotes)
 * [Lists](https://github.com/MaltheJvw/Studieteknik/wiki/Lists)
-* [Paragraphs]
+* [Paragraphs](https://github.com/MaltheJvw/Studieteknik/wiki/Paragraphs)
 
 * Øvelse 
   * vandfal

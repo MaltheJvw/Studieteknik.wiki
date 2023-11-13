@@ -24,6 +24,9 @@
 
 ![Skærmbillede 2023-11-13 031419](https://github.com/MaltheJvw/Studieteknik/assets/132903532/82173b46-5235-4e34-81d1-129904dae602)
 
+![20231113_032600](https://github.com/MaltheJvw/Studieteknik/assets/132903532/33fabdaa-fab4-4b86-bb23-6730d7731401)
+
+
 
 
 

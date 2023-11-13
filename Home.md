@@ -1,6 +1,6 @@
 # Studieteknik
 
-[Se målpind]()
+[Se målpind](https://github.com/MaltheJvw/Studieteknik/wiki/M%C3%A5lpind)
 
 
 * Øvelse 

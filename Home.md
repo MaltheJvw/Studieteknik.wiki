@@ -1,3 +1,8 @@
+#Studieteknik
+
+[Se målpind]()
+
+
 * Øvelse 
   * vandfal
   * agile

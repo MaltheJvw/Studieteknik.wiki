@@ -6,7 +6,7 @@
 
 * [Italic and Bold](https://github.com/MaltheJvw/Studieteknik/wiki/Italics-and-Bold)
 * [Headers](https://github.com/MaltheJvw/Studieteknik/wiki/Headers)
-* [Links]
+* [Links](https://github.com/MaltheJvw/Studieteknik/wiki/Links)
 * [Images]
 * [Blockquotes]
 * [Lists]

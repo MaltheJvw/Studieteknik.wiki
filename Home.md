@@ -9,7 +9,7 @@
 * [Links](https://github.com/MaltheJvw/Studieteknik/wiki/Links)
 * [Images](https://github.com/MaltheJvw/Studieteknik/wiki/Images)
 * [Blockquotes](https://github.com/MaltheJvw/Studieteknik/wiki/Blockquotes)
-* [Lists]
+* [Lists](https://github.com/MaltheJvw/Studieteknik/wiki/Lists)
 * [Paragraphs]
 
 * Øvelse 

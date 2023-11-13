@@ -12,6 +12,8 @@
 * [Lists](https://github.com/MaltheJvw/Studieteknik/wiki/Lists)
 * [Paragraphs](https://github.com/MaltheJvw/Studieteknik/wiki/Paragraphs)
 
+[My board](https://github.com/users/MaltheJvw/projects/1)
+
 * Øvelse 
   * vandfal
   * agile

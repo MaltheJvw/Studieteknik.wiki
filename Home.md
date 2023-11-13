@@ -8,7 +8,7 @@
 * [Headers](https://github.com/MaltheJvw/Studieteknik/wiki/Headers)
 * [Links](https://github.com/MaltheJvw/Studieteknik/wiki/Links)
 * [Images](https://github.com/MaltheJvw/Studieteknik/wiki/Images)
-* [Blockquotes]
+* [Blockquotes](https://github.com/MaltheJvw/Studieteknik/wiki/Blockquotes)
 * [Lists]
 * [Paragraphs]
 

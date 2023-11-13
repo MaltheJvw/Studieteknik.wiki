@@ -5,7 +5,7 @@
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
 * [Italic and Bold](https://github.com/MaltheJvw/Studieteknik/wiki/Italics-and-Bold)
-* [Headers]
+* [Headers](https://github.com/MaltheJvw/Studieteknik/wiki/Headers)
 * [Links]
 * [Images]
 * [Blockquotes]

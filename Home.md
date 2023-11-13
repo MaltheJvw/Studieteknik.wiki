@@ -4,6 +4,14 @@
 
 ### Markdown: [Tutorial](https://www.markdowntutorial.com/)
 
+* [Italic and Bold]
+* [Headers]
+* [Links]
+* [Images]
+* [Blockquotes]
+* [Lists]
+* [Paragraphs]
+
 * Øvelse 
   * vandfal
   * agile
